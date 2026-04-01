@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Execute Clan | CoD Elite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+        body { background-color: #0c0a09; color: white; font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Orbitron', sans-serif; }
+        .hero-image { 
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://plus.unsplash.com/premium_photo-1661947137018-87955a7e7123?q=80&w=1173&auto=format&fit=crop'); 
+            background-size: cover; 
+            background-position: center;
+        }
+        .stat-card { border-left: 4px solid #84cc16; } /* Verde Lima */
+    </style>
+</head>
+<body>
+
+    <nav class="p-5 flex justify-between items-center bg-stone-950 sticky top-0 z-50 border-b border-stone-800 shadow-2xl">
+        <h1 class="text-2xl font-bold text-lime-500 tracking-tighter italic">EXECUTE <span class="text-white">CLAN</span></h1>
+        <ul class="flex gap-6 items-center text-sm font-bold uppercase">
+            <li><a href="#" class="hover:text-lime-500 transition">Inicio</a></li>
+            <li><a href="#miembros" class="hover:text-lime-500 transition">Roster</a></li>
+            <li><a href="#armas" class="hover:text-lime-500 transition">Meta</a></li>
+            <li><a href="#unirse" class="bg-lime-600 px-4 py-2 rounded text-black hover:bg-lime-400 transition">¡Unirse!</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero-image h-[75vh] flex flex-col justify-center items-center text-center px-4 border-b-4 border-lime-500">
+        <span class="bg-lime-500 text-black px-2 py-1 text-xs font-bold mb-4">EST. 2009</span>
+        <h2 class="text-5xl md:text-7xl font-extrabold mb-4 italic">DOMINANDO EL CAMPO</h2>
+        <p class="text-xl text-gray-300 mb-8 max-w-2xl">Operaciones tácticas y competitivas en Call Of Duty. La ejecución es nuestra única opción.</p>
+        <a href="#unirse" class="text-lg border-2 border-lime-500 text-lime-500 px-8 py-3 hover:bg-lime-500 hover:text-black transition font-bold">RECLUTAMIENTO ABIERTO</a>
+    </header>
+
+    <section id="miembros" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl font-bold underline decoration-lime-500 underline-offset-8 inline-block uppercase italic tracking-tighter">Miembros del clan</h3>
+            <p class="text-lime-500 mt-4 font-mono text-sm animate-pulse">[ ESTADO: 17 UNIDADES ACTIVAS ]</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 0.85</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Sergio</h4>
+                <p class="text-lime-500 text-xs uppercase italic">Puta del clan</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 2.15</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Alexis</h4>
+                <p class="text-lime-500 text-xs uppercase font-bold italic">Esclavo del diablo</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.90</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Diablo</h4>
+                <p class="text-lime-500 text-xs uppercase italic">Veterano del clan</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.10</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Roller</h4>
+                <p class="text-lime-500 text-xs uppercase italic">Gordo del clan</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 0.00</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Chimos</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Castrado</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 0.0</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Chapa</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Lisiado</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.10</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Blacky</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Prieto del clan</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.19</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Lalo</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Mugroso del clan</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.35</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Goma</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">En Busca del labio</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 0.15</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Salinas</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Si.....claro juego</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.30</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Gumer</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Admin general</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 0.00</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Cacheton</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Regreso de su retiro</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.30</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Maycon</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">La mas trompuda</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.90</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Pilibert</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Cabeza de huevo</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 0.15</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Ramon</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Champs</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 0.90</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Genaro Alejos</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Busca a su pony</p>
+            </div>
+
+            <div class="bg-stone-900/40 p-6 rounded-sm border border-stone-800 relative group hover:border-lime-500 transition-all duration-300">
+                <span class="absolute top-2 right-2 text-[10px] border border-lime-500 bg-lime-500/20 text-lime-500 px-2 py-0.5 font-bold rounded">K/D: 1.00</span>
+                <h4 class="text-xl font-bold group-hover:text-lime-500 uppercase tracking-tighter mb-1">Vera</h4>
+                <p class="text-lime-500 text-xs uppercase italic font-mono">Antes jugaba</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="armas" class="bg-stone-950 py-20 px-10 border-y border-stone-800">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="text-3xl font-bold mb-10 text-lime-500 italic">EQUIPAMIENTO RECOMENDADO</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="stat-card bg-stone-900 p-6 rounded-r">
+                    <h4 class="text-xl font-bold mb-2">MCW (Fusil de Asalto)</h4>
+                    <p class="text-xs text-lime-500 font-mono mb-4">CLASE COMPETITIVA CDL</p>
+                    <ul class="text-sm text-gray-400 space-y-1 font-mono">
+                        <li>> BOCA: T51R BILLETED BRAKE</li>
+                        <li>> CAÑÓN: 16.5" CYCLONE</li>
+                        <li>> CULATA: REGAL HEAVY</li>
+                    </ul>
+                </div>
+                <div class="stat-card bg-stone-900 p-6 rounded-r">
+                    <h4 class="text-xl font-bold mb-2">RIVAL-9 (Subfusil)</h4>
+                    <p class="text-xs text-lime-500 font-mono mb-4">CLASE DE MOVILIDAD</p>
+                    <ul class="text-sm text-gray-400 space-y-1 font-mono">
+                        <li>> CAÑÓN: RIVAL-C CLEARSHOT</li>
+                        <li>> CULATA: MTZ MARAUDER</li>
+                        <li>> EMPUÑADURA: RIVAL VICE</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="unirse" class="py-20 px-10 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h3 class="text-4xl font-bold mb-6 italic">ÚNETE AL <span class="text-lime-500">SERVER</span></h3>
+            <p class="text-gray-400 mb-6">Para reclutamientos, guerras de clanes o simplemente para jugar unas partidas rápidas.</p>
+            <a href="https://discord.gg/UYVGdhbD" target="_blank" class="inline-block bg-lime-500 text-black font-black px-10 py-4 rounded hover:bg-lime-400 transition uppercase tracking-widest shadow-lg">Entrar a Discord</a>
+        </div>
+        <div class="bg-black p-4 rounded-lg border border-stone-800 shadow-2xl">
+            <p class="text-center text-xs text-stone-600 mb-4 font-mono underline uppercase tracking-widest">Servidor en vivo</p>
+            <div class="flex items-center justify-center">
+                <iframe src="https://discord.com/widget?id=1297714222985117727&theme=dark" 
+                        width="100%" 
+                        height="400" 
+                        allowtransparency="true" 
+                        frameborder="0" 
+                        sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-10 text-center text-gray-600 border-t border-stone-900">
+        <p class="text-xs tracking-widest uppercase">&copy; 2026 EXECUTE CLAN | BY EL FUTURO INGENIERO MÁS CHINGÓN</p>
+    </footer>
+
+</body>
+</html>
